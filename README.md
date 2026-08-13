@@ -1,6 +1,6 @@
-# FreeCodeCamp Model Context Protocol (MCP) Tutorial
+#  Model Context Protocol (MCP) Tutorial
 
-This repository contains the code and examples for the FreeCodeCamp course on Model Context Protocol (MCP). The repository is structured to provide both the course reference code and practice materials.
+This repository contains the code and examples for the course on Model Context Protocol (MCP). The repository is structured to provide both the course reference code and practice materials.
 
 ## Repository Structure
 
@@ -22,10 +22,6 @@ This directory contains tutorial-focused versions of the same code, with:
 Perfect for learning and experimenting on your own!
 
 ## Scenario 3: French Tax Policy Search
-
-Scenario 3 now queries the official BOFiP-Impôts RSS feed published by the
-French Direction générale des Finances publiques. It no longer queries
-FreeCodeCamp or YouTube.
 
 File: `MainCode/Scenario3/feed_mcp.py`
 

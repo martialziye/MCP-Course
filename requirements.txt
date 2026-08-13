@@ -3,3 +3,4 @@ fastapi-mcp
 uvicorn
 fastmcp
 feedparser
+pydantic

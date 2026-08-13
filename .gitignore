@@ -1,0 +1,14 @@
+# Python artifacts and local environments
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.venv/
+
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx

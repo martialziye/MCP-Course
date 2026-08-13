@@ -1,0 +1,92 @@
+[
+  {
+    "id": "python-basics",
+    "title": "Python Programming Basics",
+    "description": "Learn variables, conditions, loops, and functions with Python.",
+    "level": "beginner",
+    "language": "Python",
+    "topics": ["syntax", "loops", "functions"],
+    "duration_hours": 12
+  },
+  {
+    "id": "python-data",
+    "title": "Data Analysis with Python",
+    "description": "Explore datasets with pandas and create clear analytical summaries.",
+    "level": "intermediate",
+    "language": "Python",
+    "topics": ["pandas", "data analysis", "visualization"],
+    "duration_hours": 18
+  },
+  {
+    "id": "fastapi-services",
+    "title": "Building APIs with FastAPI",
+    "description": "Create typed Python APIs with validation, testing, and documentation.",
+    "level": "intermediate",
+    "language": "Python",
+    "topics": ["FastAPI", "REST", "testing"],
+    "duration_hours": 14
+  },
+  {
+    "id": "js-foundations",
+    "title": "JavaScript Foundations",
+    "description": "Understand JavaScript values, functions, arrays, and browser events.",
+    "level": "beginner",
+    "language": "JavaScript",
+    "topics": ["syntax", "DOM", "events"],
+    "duration_hours": 15
+  },
+  {
+    "id": "react-ui",
+    "title": "React User Interfaces",
+    "description": "Build component-based web interfaces with modern React.",
+    "level": "intermediate",
+    "language": "JavaScript",
+    "topics": ["React", "components", "state"],
+    "duration_hours": 20
+  },
+  {
+    "id": "typescript-apps",
+    "title": "Reliable Apps with TypeScript",
+    "description": "Add static types and safer refactoring to JavaScript applications.",
+    "level": "intermediate",
+    "language": "TypeScript",
+    "topics": ["types", "generics", "tooling"],
+    "duration_hours": 16
+  },
+  {
+    "id": "sql-essentials",
+    "title": "SQL Essentials",
+    "description": "Query relational data using filters, joins, and aggregations.",
+    "level": "beginner",
+    "language": "SQL",
+    "topics": ["queries", "joins", "aggregation"],
+    "duration_hours": 10
+  },
+  {
+    "id": "database-design",
+    "title": "Practical Database Design",
+    "description": "Design normalized schemas, indexes, and reliable transactions.",
+    "level": "advanced",
+    "language": "SQL",
+    "topics": ["schema design", "indexes", "transactions"],
+    "duration_hours": 17
+  },
+  {
+    "id": "git-teamwork",
+    "title": "Git for Teamwork",
+    "description": "Use branches, reviews, and conflict resolution in collaborative projects.",
+    "level": "beginner",
+    "language": "Shell",
+    "topics": ["Git", "branches", "code review"],
+    "duration_hours": 8
+  },
+  {
+    "id": "mcp-python",
+    "title": "MCP Servers with Python",
+    "description": "Build local Model Context Protocol tools and connect structured data.",
+    "level": "advanced",
+    "language": "Python",
+    "topics": ["MCP", "FastMCP", "local data"],
+    "duration_hours": 11
+  }
+]

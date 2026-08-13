@@ -1,0 +1,27 @@
+{
+    "servers": {
+        "Scenario1-Calculator-STDIO": {
+            "type": "stdio",
+            "command": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "args": [
+                "${workspaceFolder}/MainCode/Scenario1/fastmcp_calculator.py"
+            ]
+        },
+        "Scenario2-Calculator-HTTP": {
+            "type": "stdio",
+            "command": "npx",
+            "args": [
+                "-y",
+                "mcp-remote",
+                "http://localhost:8002/mcp"
+            ]
+        },
+        "Scenario3-French-Tax-Policy": {
+            "type": "stdio",
+            "command": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "args": [
+                "${workspaceFolder}/MainCode/Scenario3/feed_mcp.py"
+            ]
+        }
+    }
+}
